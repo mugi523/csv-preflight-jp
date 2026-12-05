@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-preflight-jp"
+version = "0.1.0"
+description = "A local CSV structure validator with UTF-8 and CP932 support"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+keywords = ["csv", "validation", "cp932", "japan"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+csv-preflight-jp = "csv_preflight:main"
+
+[tool.setuptools]
+py-modules = ["csv_preflight"]
